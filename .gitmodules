@@ -1,0 +1,21 @@
+[submodule "dbolser-Data-Source-Patent-EPO"]
+	path = dbolser-Data-Source-Patent-EPO
+	url = https://github.com/dbolser/dbolser-Data-Source-Patent-EPO
+[submodule "dbolser-demand-data-investigations"]
+	path = dbolser-demand-data-investigations
+	url = https://github.com/dbolser/dbolser-demand-data-investigations
+[submodule "dbolser-demand-prototype"]
+	path = dbolser-demand-prototype
+	url = https://github.com/dbolser/dbolser-demand-prototype
+[submodule "dbolser-grant-dashboard-mvp"]
+	path = dbolser-grant-dashboard-mvp
+	url = https://github.com/dbolser/dbolser-grant-dashboard-mvp
+[submodule "dbolser-ipcatalyst.github.io"]
+	path = dbolser-ipcatalyst.github.io
+	url = https://github.com/dbolser/dbolser-ipcatalyst.github.io
+[submodule "dbolser-mcp-server"]
+	path = dbolser-mcp-server
+	url = https://github.com/dbolser/dbolser-mcp-server
+[submodule "dbolser-patently_api"]
+	path = dbolser-patently_api
+	url = https://github.com/dbolser/dbolser-patently_api
